@@ -1,0 +1,46 @@
+{
+  "name": "psvrao-surgical-platform",
+  "version": "1.0.0",
+  "description": "Premium surgical innovation and medical authority platform for Dr. PSV Rao",
+  "main": "premium-index.html",
+  "scripts": {
+    "dev": "live-server --port=3000 --open=/premium-index.html",
+    "dev-standard": "live-server --port=3001 --open=/index.html",
+    "build": "echo 'Static site - no build process required'",
+    "serve": "python -m http.server 8080",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "surgical",
+    "medical",
+    "healthcare",
+    "innovation",
+    "psvrao",
+    "landing-page",
+    "premium",
+    "apple-design"
+  ],
+  "author": "PSV Rao Surgical Platform",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/psvrao/surgical-platform.git"
+  },
+  "bugs": {
+    "url": "https://github.com/psvrao/surgical-platform/issues"
+  },
+  "homepage": "https://psvrao.com",
+  "files": [
+    "*.html",
+    "*.css",
+    "*.js",
+    "*.md",
+    "*.ico"
+  ]
+}
